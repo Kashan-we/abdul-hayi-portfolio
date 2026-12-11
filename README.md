@@ -4,7 +4,8 @@ Personal portfolio of **Abdul Hayi**, a software developer and B.Tech Computer S
 
 A black and white, futuristic single-page website built with plain HTML, CSS and JavaScript. No frameworks and no build step.
 
-<!-- Add your live link here after deploying, for example: **Live site:** https://your-name.vercel.app -->
+[abdul-hayi-portfolio.vercel.app](https://abdul-hayi-portfolio.vercel.app)
+
 
 ## Features
 
